@@ -1,0 +1,109 @@
+
+body{
+    background-color: #DCDCDC;
+}
+#pasek{
+    background-color: black;
+    height: 150px;
+    width: 80%;
+    float: left;
+}
+#panel{
+    float: left;
+    width: 20%;
+    text-align: center;
+    background-color: black;
+    height: 150px;
+    color: white;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+#glowna a{
+    color: black;
+}
+#glowna{
+    background-color: #DCDCDC;
+    min-height: 900px;
+    text-align: center;
+    clear: both;
+}
+#stopka{
+    background-color: #A9A9A9;
+    height: 160px;
+    clear: both;
+}
+table{
+    background-color: white;
+    width: 600px;
+    text-align: center;
+    margin: auto;
+    border-collapse: collapse;
+}
+#s1{
+    font-size: 12px;
+    float: left;
+    width: 50%;
+    padding-top: 60px;
+    text-align: center;
+}
+#s2{
+    float: right;
+    padding-right: 10px;
+}
+#usun{
+    color: black;
+}
+td{
+    width: 200px;
+}
+#logowanie{
+    border: 1px solid black;
+    width: 250px;
+    height: 250px;
+    text-align: center;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+#logowanie input{
+    border-radius: 10px;
+}
+#formularz{
+    border: 1px solid black;
+    width: 250px;
+    height: 350px;
+    text-align: center;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+#formularz input{
+    border-radius: 10px;
+}
+a:hover{
+    color: #FFD700;
+}
+#glowna a:hover{
+    color: #FFD700;
+}
+#g1{
+    width: 25%;
+    float: left;
+    background-image: url(r3.png);
+    background-size: 100%;
+    min-height: 900px;
+    background-position: center;
+}
+#g2{
+    width: 50%;
+    float: left;
+    min-height: 900px;
+}
+#g3{
+    width: 25%;
+    float: left;
+    min-height: 900px;
+    background-image: url(r3.png);
+    background-size: 100%;
+    background-position: center;
+}
